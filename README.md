@@ -1,16 +1,33 @@
 ## Hi there 👋
 
-<!--
-**bastianjsx/bastianjsx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+  <img src="images/winter-banner.gif" width="100%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  # Hello, I'm Your Name! ❄️
+
+  Computer Science Student | Frontend Developer
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,100:8ECAE6&height=100&section=header">
+
+</div>
+
+---
+
+## 01. About Me
+
+I'm a developer interested in building
+modern and interactive web applications.
+
+## 02. Tech Stack
+
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+
+## 03. Projects
+
+Here are some of my favorite projects.
+
+## 04. GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME)
