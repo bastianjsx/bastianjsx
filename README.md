@@ -40,13 +40,27 @@
 <h3 align="center">Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,py,html,css,react,nextjs,nodejs,spring" height="44" alt="Languages and Frameworks">
+  <b>Languages & Markup</b><br><br>
+  <img src="https://skillicons.dev/icons?i=ts,js,java,py,html,css" height="44" alt="Languages & Markup"><br>
+  <code>TypeScript</code> · <code>JavaScript</code> · <code>Java</code> · <code>Python</code> · <code>HTML</code> · <code>CSS</code>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" height="44" alt="Databases and ORMs">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" height="44" alt="Tools">
+  <b>Frameworks & Libraries</b><br><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,spring" height="44" alt="Frameworks & Libraries"><br>
+  <code>React</code> · <code>Next.js</code> · <code>Node.js</code> · <code>Spring Boot</code>
+</p>
+
+<p align="center">
+  <b>Databases & ORMs</b><br><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" height="44" alt="Databases & ORMs"><br>
+  <code>PostgreSQL</code> · <code>MySQL</code> · <code>Prisma</code>
+</p>
+
+<p align="center">
+  <b>IDEs & Developer Tools</b><br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" height="44" alt="IDEs & Developer Tools"><br>
+  <code>Git</code> · <code>GitHub</code> · <code>Visual Studio Code</code> · <code>Figma</code>
 </p>
 
 <p align="center">
