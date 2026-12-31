@@ -5,8 +5,7 @@
 <h1 align="center">Juan Sebastian</h1>
 
 <p align="center">
-  I build web apps that keep track of everyday things:
-  spending, supplies, and shelves of manga.
+  I develop full-stack web applications, from building the backend and database to integrating APIs and designing a clear, easy-to-use interface.
 </p>
 
 <br>
