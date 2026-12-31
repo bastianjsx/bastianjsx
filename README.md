@@ -41,14 +41,13 @@
 <h3 align="center">Tools</h3>
 
 <p align="center">
-  <img src="assets/react.svg" height="40" alt="React" title="React">
-  <img src="assets/nextjs.svg" height="40" alt="Next.js" title="Next.js">
-  <img src="assets/typescript.svg" height="40" alt="TypeScript" title="TypeScript">
-  <img src="assets/tailwind.svg" height="40" alt="Tailwind CSS" title="Tailwind CSS">
-  <img src="assets/nodejs.svg" height="40" alt="Node.js" title="Node.js">
-  <img src="assets/spring.svg" height="40" alt="Spring Boot" title="Spring Boot">
-  <img src="assets/postgresql.svg" height="40" alt="PostgreSQL" title="PostgreSQL">
-  <img src="assets/prisma.svg" height="40" alt="Prisma" title="Prisma">
+  <img src="https://skillicons.dev/icons?i=ts,js,java,py,html,css,react,nextjs,nodejs,spring,tailwind" height="44" alt="Languages and Frameworks">
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,prisma" height="44" alt="Databases and ORMs">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,figma" height="44" alt="Tools">
 </p>
 
 <p align="center">
