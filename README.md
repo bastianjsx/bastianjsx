@@ -1,33 +1,82 @@
-## Hi there 👋
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07090D,45:293440,75:9AA8B7,100:07090D&height=190&section=header&animation=fadeIn" />
+</p>
 
-<div align="center">
+<h1 align="center">Juan Sebastian</h1>
 
-  <img src="images/winter-banner.gif" width="100%">
-
-  # Hello, I'm Your Name! ❄️
-
-  Computer Science Student | Frontend Developer
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,100:8ECAE6&height=100&section=header">
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=900&color=B8C6D4&center=true&vCenter=true&width=520&height=35&lines=FRONT-END+DEVELOPER+IN+PROGRESS;BUILDING+WITH+PURPOSE;LEARNING.+CREATING.+EVOLVING." />
+</p>
 
 ---
 
-## 01. About Me
+<h3 align="center">01 / ABOUT</h3>
 
-I'm a developer interested in building
-modern and interactive web applications.
+<p align="center">
+  Developer from Binus University(SMIT)</b>.
+</p>
 
-## 02. Tech Stack
+<p align="center">
+  Focused on strengthening the fundamentals, building practical projects<br/>
+  and growing into a well-rounded software developer.
+</p>
 
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+---
 
-## 03. Projects
+<h3 align="center">02 / TOOLKIT</h3>
 
-Here are some of my favorite projects.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github,vscode&theme=dark" />
+</p>
 
-## 04. GitHub Stats
+<p align="center">
+  <sub>Currently building the foundations. Expanding the stack with every project.</sub>
+</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME)
+---
+
+<h3 align="center">03 / SELECTED WORK</h3>
+
+<p align="center">
+  <a href="https://github.com/bastianjsx/consumely"><img src="https://img.shields.io/badge/TITAN_WEBSITE-202A35?style=for-the-badge&logo=github&logoColor=D7E0E9" /></a>
+  <a href="https://github.com/bastianjsx/OutFlow"><img src="https://img.shields.io/badge/FUNCTIONAL_CALCULATOR-202A35?style=for-the-badge&logo=github&logoColor=D7E0E9" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/bastianjsx/MangaShelf"><img src="https://img.shields.io/badge/SAYLANI_CLONE-202A35?style=for-the-badge&logo=github&logoColor=D7E0E9" /></a>
+  <a href="https://github.com/bastianjsx/ShipDecKK"><img src="https://img.shields.io/badge/FITLIFE_LANDING-202A35?style=for-the-badge&logo=github&logoColor=D7E0E9" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/bastianjsx?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-68717D?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">04 / CONTRIBUTION LOG</h3>
+
+<p align="center">
+  <img width="96%" src="https://ghchart.rshah.org/9AA4B2/basim-27" alt="GitHub contribution graph" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=11&duration=2800&pause=1000&color=9EADBC&center=true&vCenter=true&width=430&height=25&lines=CONSISTENCY+OVER+PERFECTION;SMALL+STEPS.+REAL+PROGRESS." />
+</p>
+
+---
+
+<h3 align="center">05 / FIND ME</h3>
+
+<p align="center">
+  <a href="https://github.com/bastianjsx"><img src="https://img.shields.io/badge/GITHUB-202A35?style=for-the-badge&logo=github&logoColor=D7E0E9" /></a>
+  <a href="https://muhammadbasim.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-202A35?style=for-the-badge&logo=googlechrome&logoColor=D7E0E9" /></a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=3200&pause=1000&color=B8C6D4&center=true&vCenter=true&width=440&height=30&lines=THANK+YOU+FOR+VISITING;THE+JOURNEY+CONTINUES..." />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07090D,35:293440,70:9AA8B7,100:07090D&height=130&section=footer&animation=fadeIn" />
+</p>
