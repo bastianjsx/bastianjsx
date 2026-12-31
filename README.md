@@ -2,7 +2,7 @@
   <img src="assets/sky.svg" width="880" alt="">
 </p>
 
-<h1 align="center">Bastian</h1>
+<h1 align="center">Juan Sebastian</h1>
 
 <p align="center">
   I build web apps that keep track of everyday things:
@@ -41,13 +41,13 @@
 <h3 align="center">Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,py,html,css,react,nextjs,nodejs,spring,tailwind" height="44" alt="Languages and Frameworks">
+  <img src="https://skillicons.dev/icons?i=ts,js,java,py,html,css,react,nextjs,nodejs,spring" height="44" alt="Languages and Frameworks">
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,prisma" height="44" alt="Databases and ORMs">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" height="44" alt="Databases and ORMs">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,figma" height="44" alt="Tools">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" height="44" alt="Tools">
 </p>
 
 <p align="center">
