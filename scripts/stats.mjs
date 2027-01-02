@@ -53,20 +53,20 @@ const range = (dates) => {
   return a === b ? a : `${a} - ${b}`;
 };
 
-const side = (x, value, label, note) => `<text x="${x}" y="72" font-size="30" font-weight="700" fill="#5f5efc">${value}</text>
-<text x="${x}" y="104" font-size="15" fill="#5f5efc">${label}</text>
-<text x="${x}" y="130" font-size="12" fill="#7275b7">${note}</text>`;
+const side = (x, value, label, note) => `<text x="${x}" y="72" font-size="30" font-weight="700" fill="#6ea8ff">${value}</text>
+<text x="${x}" y="104" font-size="15" fill="#6ea8ff">${label}</text>
+<text x="${x}" y="130" font-size="12" fill="#7f9cc4">${note}</text>`;
 
 writeFileSync("assets/stats.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 170" width="660" height="170" role="img" aria-label="${total} total contributions, current streak ${current.length}, longest streak ${longest.length}">
 <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">
 ${side(110, total.toLocaleString("en-US"), "Total Contributions", first ? `${format(first)} - Present` : "")}
-<text x="330" y="82" font-size="28" font-weight="700" fill="#5f5efc">${current.length}</text>
-<text x="330" y="138" font-size="15" font-weight="600" fill="#5f5efc">Current Streak</text>
-<text x="330" y="160" font-size="12" fill="#7275b7">${range(current)}</text>
+<text x="330" y="82" font-size="28" font-weight="700" fill="#6ea8ff">${current.length}</text>
+<text x="330" y="138" font-size="15" font-weight="600" fill="#6ea8ff">Current Streak</text>
+<text x="330" y="160" font-size="12" fill="#7f9cc4">${range(current)}</text>
 ${side(550, longest.length, "Longest Streak", range(longest))}
 </g>
-<path d="M220 20v130M440 20v130" stroke="#5f5efc" stroke-opacity=".35"/>
-<path d="M347 34.600A42 42 0 1 1 313 34.600" fill="none" stroke="#5f5efc" stroke-width="5" stroke-linecap="round"/>
-<path transform="translate(318 14)" fill="#5f5efc" d="M13.500.700s.700 2.600.700 4.800c0 2.100-1.400 3.700-3.400 3.700-2.100 0-3.700-1.700-3.700-3.700l.030-.360C5.200 7.500 4 10.600 4 14c0 4.400 3.600 8 8 8s8-3.600 8-8C20 8.600 17.400 3.800 13.500.700zM11.700 19c-1.800 0-3.200-1.400-3.200-3.100 0-1.600 1-2.800 2.800-3.100 1.800-.400 3.600-1.200 4.600-2.600.400 1.300.600 2.700.600 4.100 0 2.600-2.200 4.700-4.800 4.700z"/>
+<path d="M220 20v130M440 20v130" stroke="#6ea8ff" stroke-opacity=".35"/>
+<path d="M347 34.600A42 42 0 1 1 313 34.600" fill="none" stroke="#6ea8ff" stroke-width="5" stroke-linecap="round"/>
+<path transform="translate(318 14)" fill="#6ea8ff" d="M13.500.700s.700 2.600.700 4.800c0 2.100-1.400 3.700-3.400 3.700-2.100 0-3.700-1.700-3.700-3.700l.030-.360C5.200 7.500 4 10.600 4 14c0 4.400 3.600 8 8 8s8-3.600 8-8C20 8.600 17.400 3.800 13.500.700zM11.700 19c-1.800 0-3.200-1.400-3.200-3.100 0-1.600 1-2.800 2.800-3.100 1.800-.400 3.600-1.200 4.600-2.600.400 1.300.600 2.700.600 4.100 0 2.600-2.200 4.700-4.800 4.700z"/>
 </svg>
 `);
