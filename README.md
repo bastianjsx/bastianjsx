@@ -10,7 +10,29 @@
 
 <br>
 
-<h3 align="center">Projects</h3>
+<h3 align="center">Tech Stack</h3>
+
+<p align="center">
+  <b>Languages & Markup</b><br><br>
+  <img src="https://skillicons.dev/icons?i=ts,js,java,py,html,css" height="44" alt="Languages & Markup"><br>
+  <code>TypeScript</code> · <code>JavaScript</code> · <code>Java</code> · <code>Python</code> · <code>HTML</code> · <code>CSS</code>
+</p>
+
+<p align="center">
+  <b>Frameworks & Libraries</b><br><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,spring" height="44" alt="Frameworks & Libraries"><br>
+  <code>React</code> · <code>Next.js</code> · <code>Node.js</code> · <code>Spring Boot</code>
+</p>
+
+<p align="center">
+  <b>Databases & Developer Tools</b><br><br>
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,git,github,vscode,figma" height="44" alt="Databases & Developer Tools"><br>
+  <code>PostgreSQL</code> · <code>Prisma</code> · <code>Supabase</code> · <code>Git</code> · <code>GitHub</code> · <code>Visual Studio Code</code> · <code>Figma</code>
+</p>
+
+<br>
+
+<h3 align="center">Featured Projects</h3>
 
 <p align="center">
   <a href="https://github.com/bastianjsx/OutFlow"><b>OutFlow</b></a><br>
@@ -33,28 +55,6 @@
   <a href="https://github.com/bastianjsx/ShipDeckk"><b>ShipDecKK</b></a><br>
   A showroom for yachts, cargo ships, and luxury liners.<br>
   <a href="https://ship-deckk-bas.vercel.app">Live demo</a>
-</p>
-
-<br>
-
-<h3 align="center">Tools</h3>
-
-<p align="center">
-  <b>Languages & Markup</b><br><br>
-  <img src="https://skillicons.dev/icons?i=ts,js,java,py,html,css" height="44" alt="Languages & Markup"><br>
-  <code>TypeScript</code> · <code>JavaScript</code> · <code>Java</code> · <code>Python</code> · <code>HTML</code> · <code>CSS</code>
-</p>
-
-<p align="center">
-  <b>Frameworks & Libraries</b><br><br>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,spring" height="44" alt="Frameworks & Libraries"><br>
-  <code>React</code> · <code>Next.js</code> · <code>Node.js</code> · <code>Spring Boot</code>
-</p>
-
-<p align="center">
-  <b>Databases & Developer Tools</b><br><br>
-  <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,git,github,vscode,figma" height="44" alt="Databases & Developer Tools"><br>
-  <code>PostgreSQL</code> · <code>Prisma</code> · <code>Supabase</code> · <code>Git</code> · <code>GitHub</code> · <code>Visual Studio Code</code> · <code>Figma</code>
 </p>
 
 <p align="center">
