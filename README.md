@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/sky.svg" width="880" alt="">
+  <img src="assets/banner-sky.svg" width="880" alt="">
 </p>
 
 <h3><img src="assets/title-about-me.svg" width="880" alt="01 / About Me"></h3>
@@ -9,9 +9,9 @@
 <td>
 
 <img src="assets/about.jpg" align="left" width="200" alt="Illustration of a blue-haired girl kneeling on a beach at night">
-<img src="assets/about-me-points.svg" align="right" width="274" alt="A Little More About Me. Currently Focused: Full-Stack Development. Currently Learning: Advanced Software Engineering. Hobbies: Gaming, Music, Anime, Comics">
+<img src="assets/about-me-list.svg" align="right" width="266" alt="A Little More About Me. Currently Focused: Full-Stack Development. Currently Learning: Advanced Software Engineering. Hobbies: Gaming, Music, Anime, Comic">
 
-Hi there! I'm <b>Juan Sebastian</b>, a Computer Science student at <b>BINUS University</b>.
+Hi there! I'm <b>Juan Sebastian</b>, a Computer Science undergraduate at <b>BINUS University</b>.
 
 I develop <b>full-stack web applications</b>, from building the backend and database to integrating APIs and designing a clear, easy-to-use interface.
 
@@ -76,14 +76,15 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 <img src="assets/spacer.svg" width="880" alt="">
 
 <p align="center">
-  <a href="https://github.com/bastianjsx/OutFlow"><img src="assets/project-outflow.svg" width="400" alt="OutFlow: Finds receipts in Gmail and turns them into expenses you confirm."></a>
-  <a href="https://github.com/bastianjsx/Consumely"><img src="assets/project-consumely.svg" width="400" alt="Consumely: Knows what is left in the bathroom cabinet and when it runs out."></a>
-  <a href="https://github.com/bastianjsx/MangaShelf"><img src="assets/project-mangashelf.svg" width="400" alt="MangaShelf: A manga shelf you can rearrange by hand, synced with AniList."></a>
-  <a href="https://github.com/bastianjsx/ShipDecKK"><img src="assets/project-shipdeckk.svg" width="400" alt="ShipDecKK: A showroom for yachts, cargo ships, and luxury liners."></a>
+  <a href="https://outflow-bas.vercel.app"><img src="assets/preview-outflow.svg" width="400" alt="OutFlow: Finds receipts in Gmail and turns them into expenses you confirm."></a>
+  <a href="https://consumely.vercel.app"><img src="assets/preview-consumely.svg" width="400" alt="Consumely: Knows what is left in the bathroom cabinet and when it runs out."></a>
+  <a href="https://manga-shelf-bas.vercel.app"><img src="assets/preview-mangashelf.svg" width="400" alt="MangaShelf: A manga shelf you can rearrange by hand, synced with AniList."></a>
+  <a href="https://ship-deckk-bas.vercel.app"><img src="assets/preview-shipdeckk.svg" width="400" alt="ShipDecKK: A showroom for yachts, cargo ships, and luxury liners."></a>
 </p>
 
 <p align="center">
-  <b>Live demos:</b> <a href="https://outflow-bas.vercel.app">OutFlow</a> · <a href="https://consumely.vercel.app">Consumely</a> · <a href="https://manga-shelf-bas.vercel.app">MangaShelf</a> · <a href="https://ship-deckk-bas.vercel.app">ShipDecKK</a>
+  Click a project to open its live demo<br>
+  <b>Source code:</b> <a href="https://github.com/bastianjsx/OutFlow">OutFlow</a> · <a href="https://github.com/bastianjsx/Consumely">Consumely</a> · <a href="https://github.com/bastianjsx/MangaShelf">MangaShelf</a> · <a href="https://github.com/bastianjsx/ShipDecKK">ShipDecKK</a>
 </p>
 
 <img src="assets/spacer.svg" width="880" alt="">
@@ -129,5 +130,5 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 </table>
 
 <p align="center">
-  <img src="assets/town.svg" width="880" alt="">
+  <img src="assets/banner-town.svg" width="880" alt="">
 </p>
