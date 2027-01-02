@@ -57,6 +57,24 @@
   <a href="https://ship-deckk-bas.vercel.app">Live demo</a>
 </p>
 
+<br>
+
+<h3 align="center">Connect</h3>
+
+<p align="center">
+  <a href="https://github.com/bastianjsx"><img src="https://img.shields.io/badge/GitHub-0f1444?style=for-the-badge&logo=github&logoColor=cfd8ff" height="30" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="https://img.shields.io/badge/LinkedIn-0f1444?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2NmZDhmZiI%2BPHBhdGggZD0iTTIgOGg0LjUwMHYxNEgyek00LjI1MCAxLjUwMGEyLjYwMCAyLjYwMCAwIDEgMSAwIDUuMjAwIDIuNjAwIDIuNjAwIDAgMCAxIDAtNS4yMDB6TTkgOGg0LjMwMHYyYy43LTEuMjAwIDIuMjAwLTIuMzAwIDQuMzAwLTIuMzAwIDQuNDAwIDAgNS40MDAgMi44MDAgNS40MDAgNi42MDBWMjJoLTQuNTAwdi02LjkwMGMwLTEuNzAwIDAtMy42MDAtMi4zMDAtMy42MDBzLTIuNzAwIDEuNzAwLTIuNzAwIDMuNTAwdjdIOXoiLz48L3N2Zz4%3D&logoColor=cfd8ff" height="30" alt="LinkedIn"></a>
+  <a href="https://juans-portofolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f1444?style=for-the-badge&logo=vercel&logoColor=cfd8ff" height="30" alt="Portfolio"></a>
+</p>
+
+<br>
+
+<h3 align="center">Contribution</h3>
+
+<p align="center">
+  <img src="assets/contributions.svg" width="880" alt="GitHub contributions over the last year">
+</p>
+
 <p align="center">
   <img src="assets/town.svg" width="880" alt="">
 </p>
