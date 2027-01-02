@@ -14,7 +14,7 @@
 
 <img src="assets/spacer.svg" width="880" alt="">
 
-<img src="assets/about.jpg" align="left" width="240" alt="Illustration of a blue-haired girl kneeling on a beach at night">
+<img src="assets/about.jpg" align="left" width="200" alt="Illustration of a blue-haired girl kneeling on a beach at night">
 
 <br>
 
@@ -23,12 +23,6 @@ Hi there! I'm <b>Juan Sebastian</b>, a Computer Science student at <b>BINUS Univ
 I develop <b>full-stack web applications</b>, from building the backend and database to integrating APIs and designing a clear, easy-to-use interface.
 
 I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <b>Node.js, Spring Boot, and PostgreSQL</b> on the back end.
-
-<img src="assets/divider.svg" width="460" alt="">
-
-<b>Live projects:</b> four web apps you can try, with demos linked below<br>
-<b>Side project:</b> an interactive <a href="https://juans-portofolio.vercel.app/">3D portfolio</a> styled as a scrapbook<br>
-<b>Languages:</b> Indonesian (native), English (professional)
 
 <p align="left">
   <b>Contact me</b><br>
@@ -41,12 +35,7 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 
 <h3>A Little More About Me</h3>
 
-<p align="left">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/about/focused-light.svg"><img src="assets/about/focused.svg" width="360" alt="Currently Focused: Full-Stack Development"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/about/learning-light.svg"><img src="assets/about/learning.svg" width="360" alt="Currently Learning: Advanced TypeScript"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/about/interested-light.svg"><img src="assets/about/interested.svg" width="360" alt="Interested In: Creative UI/UX &amp; Animation"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/about/beyond-light.svg"><img src="assets/about/beyond.svg" width="360" alt="Beyond Coding: Gaming &amp; Technology"></picture>
-</p>
+<img src="assets/about-more.svg" width="756" alt="Currently Focused: Full-Stack Development. Currently Learning: Advanced TypeScript. Interested In: Creative UI/UX &amp; Animation. Beyond Coding: Gaming &amp; Technology">
 
 </dd>
 </dl>
