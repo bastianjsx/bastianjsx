@@ -1,15 +1,18 @@
-// Draws the last year of GitHub contributions as assets/contributions.svg.
+// Draws this calendar year of GitHub contributions as assets/contributions.svg.
 import { writeFileSync } from "node:fs";
 
 const user = "bastianjsx";
+const year = new Date().getUTCFullYear();
 // One blue at rising strength, so it reads on both light and dark themes.
-const blue = "#5b78ff";
+const blue = "#5f5efc";
 const strengths = [0.14, 0.35, 0.55, 0.78, 1];
 const pitch = 15, left = 62, top = 24;
 const cell = (x, y, level) =>
   `<rect x="${x}" y="${y}" width="11" height="11" rx="2.5" fill-opacity="${strengths[level]}"/>`;
 
-const res = await fetch(`https://github.com/users/${user}/contributions`);
+const res = await fetch(
+  `https://github.com/users/${user}/contributions?from=${year}-01-01&to=${year}-12-31`,
+);
 if (!res.ok) throw new Error(`GitHub returned ${res.status}`);
 const html = await res.text();
 
@@ -20,7 +23,7 @@ const days = [...html.matchAll(/<td[^>]*data-date[^>]*>/g)]
   }))
   .sort((a, b) => a.date.localeCompare(b.date));
 // Keep the previous image if GitHub changes its markup.
-if (days.length < 300 || days.some((d) => !(d.level in strengths)))
+if (days.length < 365 || !days[0].date.startsWith(`${year}-01-01`) || days.some((d) => !(d.level in strengths)))
   throw new Error("Could not read the contribution calendar");
 
 const start = new Date(days[0].date);
@@ -50,12 +53,13 @@ const weekdays = [["Mon", 1], ["Wed", 3], ["Fri", 5]]
 const legendY = top + 7 * pitch + 10;
 const legend = strengths.map((_, level) => cell(747 + level * pitch, legendY, level));
 const legendText = [
+  `<text x="${left}" y="${legendY + 9}" font-weight="600">${year}</text>`,
   `<text x="741" y="${legendY + 9}" text-anchor="end">Less</text>`,
   `<text x="824" y="${legendY + 9}">More</text>`,
 ];
 
-writeFileSync("assets/contributions.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="880" height="156" role="img" aria-label="GitHub contributions over the last year">
-<g fill="#7181b8" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">
+writeFileSync("assets/contributions.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="880" height="156" role="img" aria-label="GitHub contributions in ${year}">
+<g fill="#7275b7" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">
 ${[...months, ...weekdays, ...legendText].join("\n")}
 </g>
 <g fill="${blue}">

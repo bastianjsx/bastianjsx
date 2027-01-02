@@ -77,24 +77,7 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 <tr>
 <td>
 
-<h3><img src="assets/title-connect.svg" width="880" alt="04 / Connect"></h3>
-
-<p align="center">
-  <a href="https://github.com/bastianjsx"><img src="assets/connect-github.svg" height="54" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="assets/connect-linkedin.svg" height="54" alt="LinkedIn"></a>
-  <a href="https://juans-portofolio.vercel.app/"><img src="assets/connect-portfolio.svg" height="54" alt="Portfolio"></a>
-  <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="54" alt="Gmail"></a>
-</p>
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td>
-
-<h3><img src="assets/title-github-stats.svg" width="880" alt="05 / GitHub Stats"></h3>
+<h3><img src="assets/title-github-stats.svg" width="880" alt="04 / GitHub Stats"></h3>
 
 <p align="center">
   <img src="assets/stats.svg" width="660" alt="Total contributions, current streak and longest streak">
@@ -108,10 +91,27 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 <tr>
 <td>
 
-<h3><img src="assets/title-contribution.svg" width="880" alt="06 / Contribution"></h3>
+<h3><img src="assets/title-contribution.svg" width="880" alt="05 / Contribution"></h3>
 
 <p align="center">
-  <img src="assets/contributions.svg" width="880" alt="GitHub contributions over the last year">
+  <img src="assets/contributions.svg" width="880" alt="GitHub contributions this year">
+</p>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+<h3><img src="assets/title-connect.svg" width="880" alt="06 / Connect"></h3>
+
+<p align="center">
+  <a href="https://github.com/bastianjsx"><img src="assets/connect-github.svg" height="54" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="assets/connect-linkedin.svg" height="54" alt="LinkedIn"></a>
+  <a href="https://juans-portofolio.vercel.app/"><img src="assets/connect-portfolio.svg" height="54" alt="Portfolio"></a>
+  <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="54" alt="Gmail"></a>
 </p>
 
 </td>
