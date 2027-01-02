@@ -52,15 +52,9 @@
 </p>
 
 <p align="center">
-  <b>Databases & ORMs</b><br><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" height="44" alt="Databases & ORMs"><br>
-  <code>PostgreSQL</code> · <code>MySQL</code> · <code>Prisma</code>
-</p>
-
-<p align="center">
-  <b>IDEs & Developer Tools</b><br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" height="44" alt="IDEs & Developer Tools"><br>
-  <code>Git</code> · <code>GitHub</code> · <code>Visual Studio Code</code> · <code>Figma</code>
+  <b>Databases & Developer Tools</b><br><br>
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,git,github,vscode,figma" height="44" alt="Databases & Developer Tools"><br>
+  <code>PostgreSQL</code> · <code>Prisma</code> · <code>Supabase</code> · <code>Git</code> · <code>GitHub</code> · <code>Visual Studio Code</code> · <code>Figma</code>
 </p>
 
 <p align="center">
