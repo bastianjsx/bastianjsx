@@ -14,7 +14,7 @@
 
 <img src="assets/spacer.svg" width="880" alt="">
 
-<img src="assets/about.jpg" align="left" width="200" alt="Illustration of a blue-haired girl kneeling on a beach at night">
+<img src="assets/about.jpg" align="left" width="240" alt="Illustration of a blue-haired girl kneeling on a beach at night">
 
 <br>
 
@@ -25,17 +25,18 @@ I develop <b>full-stack web applications</b>, from building the backend and data
 I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <b>Node.js, Spring Boot, and PostgreSQL</b> on the back end.
 
 <p align="left">
+  <b>A Little More About Me</b><br>
+  <img src="assets/about-more.svg" width="490" alt="Currently Focused: Full-Stack Development. Currently Learning: Advanced TypeScript. Interested In: Creative UI/UX &amp; Animation. Beyond Coding: Gaming &amp; Technology">
+</p>
+
+<br clear="both">
+
+<p align="left">
   <b>Contact me</b><br>
   <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="assets/connect-linkedin.svg" height="42" alt="LinkedIn"></a>
   <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="42" alt="Gmail"></a>
   <a href="https://github.com/bastianjsx"><img src="assets/connect-github.svg" height="42" alt="GitHub"></a>
 </p>
-
-<br clear="both">
-
-<h3>A Little More About Me</h3>
-
-<img src="assets/about-more.svg" width="756" alt="Currently Focused: Full-Stack Development. Currently Learning: Advanced TypeScript. Interested In: Creative UI/UX &amp; Animation. Beyond Coding: Gaming &amp; Technology">
 
 </dd>
 </dl>
