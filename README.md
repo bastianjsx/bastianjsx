@@ -24,12 +24,14 @@ I develop <b>full-stack web applications</b>, from building the backend and data
 
 I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <b>Node.js, Spring Boot, and PostgreSQL</b> on the back end.
 
+<img src="assets/divider-small.svg" width="490" alt="">
+
 <p align="left">
   <b>A Little More About Me</b><br>
   <img src="assets/about-more.svg" width="490" alt="Currently Focused: Full-Stack Development. Currently Learning: Advanced TypeScript. Interested In: Creative UI/UX &amp; Animation. Beyond Coding: Gaming &amp; Technology">
 </p>
 
-<br clear="both">
+<img src="assets/divider-small.svg" width="490" alt="">
 
 <p align="left">
   <b>Contact me</b><br>
@@ -37,6 +39,8 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
   <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="42" alt="Gmail"></a>
   <a href="https://github.com/bastianjsx"><img src="assets/connect-github.svg" height="42" alt="GitHub"></a>
 </p>
+
+<br clear="both">
 
 </dd>
 </dl>
