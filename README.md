@@ -7,14 +7,11 @@
 <table>
 <tr>
 <td>
-<dl>
-<dd>
-<dl>
-<dd>
 
 <img src="assets/spacer.svg" width="880" alt="">
 
-<img src="assets/about.jpg" align="left" width="240" alt="Illustration of a blue-haired girl kneeling on a beach at night">
+<img src="assets/about.jpg" align="left" width="208" alt="Illustration of a blue-haired girl kneeling on a beach at night">
+<img src="assets/about-list.svg" align="right" width="240" alt="A Little More About Me. Currently Focused: Full-Stack Development. Currently Learning: Advanced TypeScript. Interested In: Creative UI/UX &amp; Animation. Beyond Coding: Gaming &amp; Technology">
 
 <br>
 
@@ -24,14 +21,9 @@ I develop <b>full-stack web applications</b>, from building the backend and data
 
 I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <b>Node.js, Spring Boot, and PostgreSQL</b> on the back end.
 
-<img src="assets/divider-small.svg" width="490" alt="">
+<br clear="both">
 
-<p align="left">
-  <b>A Little More About Me</b><br>
-  <img src="assets/about-more.svg" width="490" alt="Currently Focused: Full-Stack Development. Currently Learning: Advanced TypeScript. Interested In: Creative UI/UX &amp; Animation. Beyond Coding: Gaming &amp; Technology">
-</p>
-
-<img src="assets/divider-small.svg" width="490" alt="">
+<img src="assets/divider.svg" width="880" alt="">
 
 <p align="left">
   <b>Contact me</b><br>
@@ -40,12 +32,8 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
   <a href="https://github.com/bastianjsx"><img src="assets/connect-github.svg" height="42" alt="GitHub"></a>
 </p>
 
-<br clear="both">
+<img src="assets/spacer.svg" width="880" alt="">
 
-</dd>
-</dl>
-</dd>
-</dl>
 </td>
 </tr>
 </table>
@@ -55,10 +43,6 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 <table>
 <tr>
 <td>
-<dl>
-<dd>
-<dl>
-<dd>
 
 <h3>Languages & Markup</h3>
 
@@ -85,10 +69,8 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
   <code>PostgreSQL</code> · <code>Prisma</code> · <code>Supabase</code> · <code>Git</code> · <code>GitHub</code> · <code>Visual Studio Code</code> · <code>Figma</code>
 </p>
 
-</dd>
-</dl>
-</dd>
-</dl>
+<img src="assets/spacer.svg" width="880" alt="">
+
 </td>
 </tr>
 </table>
@@ -98,28 +80,22 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 <table>
 <tr>
 <td>
-<dl>
-<dd>
-<dl>
-<dd>
 
 <img src="assets/spacer.svg" width="880" alt="">
 
 <p align="center">
-  <a href="https://github.com/bastianjsx/OutFlow"><img src="assets/project-outflow.svg" width="370" alt="OutFlow: Finds receipts in Gmail and turns them into expenses you confirm."></a>
-  <a href="https://github.com/bastianjsx/Consumely"><img src="assets/project-consumely.svg" width="370" alt="Consumely: Knows what is left in the bathroom cabinet and when it runs out."></a>
-  <a href="https://github.com/bastianjsx/MangaShelf"><img src="assets/project-mangashelf.svg" width="370" alt="MangaShelf: A manga shelf you can rearrange by hand, synced with AniList."></a>
-  <a href="https://github.com/bastianjsx/ShipDecKK"><img src="assets/project-shipdeckk.svg" width="370" alt="ShipDecKK: A showroom for yachts, cargo ships, and luxury liners."></a>
+  <a href="https://github.com/bastianjsx/OutFlow"><img src="assets/project-outflow.svg" width="400" alt="OutFlow: Finds receipts in Gmail and turns them into expenses you confirm."></a>
+  <a href="https://github.com/bastianjsx/Consumely"><img src="assets/project-consumely.svg" width="400" alt="Consumely: Knows what is left in the bathroom cabinet and when it runs out."></a>
+  <a href="https://github.com/bastianjsx/MangaShelf"><img src="assets/project-mangashelf.svg" width="400" alt="MangaShelf: A manga shelf you can rearrange by hand, synced with AniList."></a>
+  <a href="https://github.com/bastianjsx/ShipDecKK"><img src="assets/project-shipdeckk.svg" width="400" alt="ShipDecKK: A showroom for yachts, cargo ships, and luxury liners."></a>
 </p>
 
 <p align="center">
   <b>Live demos:</b> <a href="https://outflow-bas.vercel.app">OutFlow</a> · <a href="https://consumely.vercel.app">Consumely</a> · <a href="https://manga-shelf-bas.vercel.app">MangaShelf</a> · <a href="https://ship-deckk-bas.vercel.app">ShipDecKK</a>
 </p>
 
-</dd>
-</dl>
-</dd>
-</dl>
+<img src="assets/spacer.svg" width="880" alt="">
+
 </td>
 </tr>
 </table>
@@ -129,10 +105,6 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 <table>
 <tr>
 <td>
-<dl>
-<dd>
-<dl>
-<dd>
 
 <img src="assets/spacer.svg" width="880" alt="">
 
@@ -140,10 +112,8 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
   <img src="assets/stats.svg" width="660" alt="Total contributions, current streak and longest streak">
 </p>
 
-</dd>
-</dl>
-</dd>
-</dl>
+<img src="assets/spacer.svg" width="880" alt="">
+
 </td>
 </tr>
 </table>
@@ -153,10 +123,6 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 <table>
 <tr>
 <td>
-<dl>
-<dd>
-<dl>
-<dd>
 
 <img src="assets/spacer.svg" width="880" alt="">
 
@@ -164,10 +130,8 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
   <img src="assets/contributions.svg" width="880" alt="GitHub contributions this year">
 </p>
 
-</dd>
-</dl>
-</dd>
-</dl>
+<img src="assets/spacer.svg" width="880" alt="">
+
 </td>
 </tr>
 </table>
