@@ -9,7 +9,7 @@
 <td>
 
 <img src="assets/about.jpg" align="left" width="200" alt="Illustration of a blue-haired girl kneeling on a beach at night">
-<img src="assets/about-me-facts.svg" align="right" width="264" alt="A Little More About Me. Currently Focused: Full-Stack Development. Currently Learning: Advanced Software Engineering. Hobbies: Gaming, Music, Anime, Comics">
+<img src="assets/about-me-points.svg" align="right" width="274" alt="A Little More About Me. Currently Focused: Full-Stack Development. Currently Learning: Advanced Software Engineering. Hobbies: Gaming, Music, Anime, Comics">
 
 Hi there! I'm <b>Juan Sebastian</b>, a Computer Science student at <b>BINUS University</b>.
 
