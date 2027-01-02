@@ -4,7 +4,7 @@ import { writeFileSync } from "node:fs";
 const user = "bastianjsx";
 const year = new Date().getUTCFullYear();
 // One blue at rising strength, so it reads on both light and dark themes.
-const blue = "#6ea8ff";
+const blue = "#3d7be0";
 const strengths = [0.14, 0.35, 0.55, 0.78, 1];
 const pitch = 15, left = 62, top = 24;
 const cell = (x, y, level) =>
@@ -59,7 +59,7 @@ const legendText = [
 ];
 
 writeFileSync("assets/contributions.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="880" height="156" role="img" aria-label="GitHub contributions in ${year}">
-<g fill="#7f9cc4" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">
+<g fill="#6482ad" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">
 ${[...months, ...weekdays, ...legendText].join("\n")}
 </g>
 <g fill="${blue}">

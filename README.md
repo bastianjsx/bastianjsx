@@ -2,11 +2,13 @@
   <img src="assets/sky.svg" width="880" alt="">
 </p>
 
+<h3><img src="assets/title-about-me.svg" width="880" alt="01 / About Me"></h3>
+
 <table>
 <tr>
 <td>
 
-<h3><img src="assets/title-about-me.svg" width="880" alt="01 / About Me"></h3>
+<img src="assets/spacer.svg" width="880" alt="">
 
 <img src="assets/about.jpg" align="left" width="240" alt="Illustration of a blue-haired girl kneeling on a beach at night">
 
@@ -20,15 +22,19 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 
 <br clear="both">
 
+<img src="assets/spacer.svg" width="880" alt="">
+
 </td>
 </tr>
 </table>
+
+<h3><img src="assets/title-tech-stack.svg" width="880" alt="02 / Tech Stack"></h3>
 
 <table>
 <tr>
 <td>
 
-<h3><img src="assets/title-tech-stack.svg" width="880" alt="02 / Tech Stack"></h3>
+<img src="assets/spacer.svg" width="880" alt="">
 
 <p align="center">
   <b>Languages & Markup</b><br><br>
@@ -48,15 +54,19 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
   <code>PostgreSQL</code> · <code>Prisma</code> · <code>Supabase</code> · <code>Git</code> · <code>GitHub</code> · <code>Visual Studio Code</code> · <code>Figma</code>
 </p>
 
+<img src="assets/spacer.svg" width="880" alt="">
+
 </td>
 </tr>
 </table>
+
+<h3><img src="assets/title-featured-projects.svg" width="880" alt="03 / Featured Projects"></h3>
 
 <table>
 <tr>
 <td>
 
-<h3><img src="assets/title-featured-projects.svg" width="880" alt="03 / Featured Projects"></h3>
+<img src="assets/spacer.svg" width="880" alt="">
 
 <p align="center">
   <a href="https://github.com/bastianjsx/OutFlow"><img src="assets/project-outflow.svg" width="400" alt="OutFlow: Finds receipts in Gmail and turns them into expenses you confirm."></a>
@@ -69,43 +79,55 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
   <b>Live demos:</b> <a href="https://outflow-bas.vercel.app">OutFlow</a> · <a href="https://consumely.vercel.app">Consumely</a> · <a href="https://manga-shelf-bas.vercel.app">MangaShelf</a> · <a href="https://ship-deckk-bas.vercel.app">ShipDecKK</a>
 </p>
 
+<img src="assets/spacer.svg" width="880" alt="">
+
 </td>
 </tr>
 </table>
+
+<h3><img src="assets/title-github-stats.svg" width="880" alt="04 / GitHub Stats"></h3>
 
 <table>
 <tr>
 <td>
 
-<h3><img src="assets/title-github-stats.svg" width="880" alt="04 / GitHub Stats"></h3>
+<img src="assets/spacer.svg" width="880" alt="">
 
 <p align="center">
   <img src="assets/stats.svg" width="660" alt="Total contributions, current streak and longest streak">
 </p>
 
+<img src="assets/spacer.svg" width="880" alt="">
+
 </td>
 </tr>
 </table>
+
+<h3><img src="assets/title-contribution.svg" width="880" alt="05 / Contribution"></h3>
 
 <table>
 <tr>
 <td>
 
-<h3><img src="assets/title-contribution.svg" width="880" alt="05 / Contribution"></h3>
+<img src="assets/spacer.svg" width="880" alt="">
 
 <p align="center">
   <img src="assets/contributions.svg" width="880" alt="GitHub contributions this year">
 </p>
 
+<img src="assets/spacer.svg" width="880" alt="">
+
 </td>
 </tr>
 </table>
+
+<h3><img src="assets/title-connect.svg" width="880" alt="06 / Connect"></h3>
 
 <table>
 <tr>
 <td>
 
-<h3><img src="assets/title-connect.svg" width="880" alt="06 / Connect"></h3>
+<img src="assets/spacer.svg" width="880" alt="">
 
 <p align="center">
   <a href="https://github.com/bastianjsx"><img src="assets/connect-github.svg" height="54" alt="GitHub"></a>
@@ -113,6 +135,8 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
   <a href="https://juans-portofolio.vercel.app/"><img src="assets/connect-portfolio.svg" height="54" alt="Portfolio"></a>
   <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="54" alt="Gmail"></a>
 </p>
+
+<img src="assets/spacer.svg" width="880" alt="">
 
 </td>
 </tr>
