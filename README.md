@@ -21,7 +21,7 @@ I develop <b>full-stack web applications</b>, from building the backend and data
 
 I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <b>Node.js, Spring Boot, and PostgreSQL</b> on the back end.
 
-<p align="left">
+<p align="center">
   <img src="assets/divider-contact.svg" width="560" alt=""><br>
   <b>Contact me</b><br>
   <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="assets/connect-linkedin.svg" height="42" alt="LinkedIn"></a>
