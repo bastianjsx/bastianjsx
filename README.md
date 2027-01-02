@@ -9,7 +9,7 @@
 <td>
 
 <img src="assets/about.jpg" align="left" width="232" alt="Illustration of a blue-haired girl kneeling on a beach at night">
-<img src="assets/about-side.svg" align="right" width="212" alt="A Little More About Me. Currently Focused: Full-Stack Development. Currently Learning: Advanced TypeScript. Beyond Coding: Gaming &amp; Technology">
+<img src="assets/about-points.svg" align="right" width="250" alt="A Little More About Me. Currently Focused: Full-Stack Development. Currently Learning: Advanced TypeScript. Beyond Coding: Gaming &amp; Technology">
 
 Hi there! I'm <b>Juan Sebastian</b>, a Computer Science student at <b>BINUS University</b>.
 
@@ -17,7 +17,7 @@ I develop <b>full-stack web applications</b>, from building the backend and data
 
 I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <b>Node.js, Spring Boot, and PostgreSQL</b> on the back end.
 
-<img src="assets/divider-contact.svg" width="540" alt="">
+<img src="assets/divider-contact.svg" width="560" alt="">
 
 <p align="center">
   <img src="assets/title-contact.svg" width="120" alt="Contact Me"><br>
