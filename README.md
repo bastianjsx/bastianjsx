@@ -8,12 +8,8 @@
 <tr>
 <td>
 
-<img src="assets/spacer.svg" width="880" alt="">
-
-<img src="assets/about.jpg" align="left" width="244" alt="Illustration of a blue-haired girl kneeling on a beach at night">
+<img src="assets/about.jpg" align="left" width="232" alt="Illustration of a blue-haired girl kneeling on a beach at night">
 <img src="assets/about-side.svg" align="right" width="212" alt="A Little More About Me. Currently Focused: Full-Stack Development. Currently Learning: Advanced TypeScript. Beyond Coding: Gaming &amp; Technology">
-
-<br>
 
 Hi there! I'm <b>Juan Sebastian</b>, a Computer Science student at <b>BINUS University</b>.
 
@@ -23,15 +19,12 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 
 <img src="assets/divider-contact.svg" width="540" alt="">
 
-<h3 align="center">Contact Me</h3>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="assets/connect-linkedin.svg" height="52" alt="LinkedIn"></a>
-  <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="52" alt="Gmail"></a>
-  <a href="https://github.com/bastianjsx"><img src="assets/connect-github.svg" height="52" alt="GitHub"></a>
+  <img src="assets/title-contact.svg" width="120" alt="Contact Me"><br>
+  <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="assets/connect-linkedin.svg" height="47" alt="LinkedIn"></a>
+  <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="47" alt="Gmail"></a>
+  <a href="https://github.com/bastianjsx"><img src="assets/connect-github.svg" height="47" alt="GitHub"></a>
 </p>
-
-<br clear="both">
 
 </td>
 </tr>
