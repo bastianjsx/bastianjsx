@@ -82,11 +82,6 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
   <a href="https://ship-deckk-bas.vercel.app"><img src="assets/preview-shipdeckk.svg" width="400" alt="ShipDecKK: A showroom for yachts, cargo ships, and luxury liners."></a>
 </p>
 
-<p align="center">
-  Click a project to open its live demo<br>
-  <b>Source code:</b> <a href="https://github.com/bastianjsx/OutFlow">OutFlow</a> · <a href="https://github.com/bastianjsx/Consumely">Consumely</a> · <a href="https://github.com/bastianjsx/MangaShelf">MangaShelf</a> · <a href="https://github.com/bastianjsx/ShipDecKK">ShipDecKK</a>
-</p>
-
 <img src="assets/spacer.svg" width="880" alt="">
 
 </td>
