@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 44" width="880" height="44" role="img" aria-label="01 / About Me"><title>01 / About Me</title>
 <style>@keyframes m{0%{transform:translateX(-260px)}82%,100%{transform:translateX(651px)}}@keyframes k{0%,66%,100%{opacity:.5}82%{opacity:1}}.m{animation:m 14s linear -0s infinite}.k{animation:k 14s ease-in-out -0s infinite}@media(prefers-reduced-motion:reduce){.m{display:none}.k{animation:none}}</style>
-<defs><linearGradient id="g"><stop offset="0" stop-color="#1637a6"/><stop offset="1" stop-color="#1637a6" stop-opacity=".15"/></linearGradient><linearGradient id="h"><stop offset="0" stop-color="#b8cbfa" stop-opacity="0"/><stop offset=".5" stop-color="#b8cbfa" stop-opacity=".6"/><stop offset="1" stop-color="#b8cbfa" stop-opacity="0"/></linearGradient><clipPath id="c"><rect x="197" y="21" width="651" height="2" rx="1"/></clipPath></defs>
-<text x="0" y="29" textLength="42" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="17" font-weight="600" fill="#1637a6">01 /</text>
-<text x="58" y="30" textLength="113" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#1637a6">About Me</text>
+<defs><linearGradient id="g"><stop offset="0" stop-color="#5b85ff"/><stop offset="1" stop-color="#5b85ff" stop-opacity=".15"/></linearGradient><linearGradient id="h"><stop offset="0" stop-color="#b8cbfa" stop-opacity="0"/><stop offset=".5" stop-color="#b8cbfa" stop-opacity=".6"/><stop offset="1" stop-color="#b8cbfa" stop-opacity="0"/></linearGradient><clipPath id="c"><rect x="197" y="21" width="651" height="2" rx="1"/></clipPath></defs>
+<text x="0" y="29" textLength="42" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="17" font-weight="600" fill="#5b85ff">01 /</text>
+<text x="58" y="30" textLength="113" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#5b85ff">About Me</text>
 <rect x="197" y="21" width="651" height="2" rx="1" fill="url(#g)"/>
 <g clip-path="url(#c)"><rect class="m" x="197" y="21" width="260" height="2" fill="url(#h)"/></g>
-<path class="k" fill="#3f63dc" d="M866 14Q867 21 874 22 867 23 866 30 865 23 858 22 865 21 866 14z"/>
+<path class="k" fill="#86a5ff" d="M866 14Q867 21 874 22 867 23 866 30 865 23 858 22 865 21 866 14z"/>
 </svg>
