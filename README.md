@@ -36,19 +36,19 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 
 <img src="assets/spacer.svg" width="880" alt="">
 
-<p align="center">
+<p align="left">
   <b>Languages & Markup</b><br><br>
   <img src="https://skillicons.dev/icons?i=ts,js,java,py,html,css" height="44" alt="Languages & Markup"><br>
   <code>TypeScript</code> · <code>JavaScript</code> · <code>Java</code> · <code>Python</code> · <code>HTML</code> · <code>CSS</code>
 </p>
 
-<p align="center">
+<p align="left">
   <b>Frameworks & Libraries</b><br><br>
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,spring" height="44" alt="Frameworks & Libraries"><br>
   <code>React</code> · <code>Next.js</code> · <code>Node.js</code> · <code>Spring Boot</code>
 </p>
 
-<p align="center">
+<p align="left">
   <b>Databases & Developer Tools</b><br><br>
   <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,git,github,vscode,figma" height="44" alt="Databases & Developer Tools"><br>
   <code>PostgreSQL</code> · <code>Prisma</code> · <code>Supabase</code> · <code>Git</code> · <code>GitHub</code> · <code>Visual Studio Code</code> · <code>Figma</code>
