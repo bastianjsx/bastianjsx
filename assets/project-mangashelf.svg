@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 168" width="400" height="168" role="img" aria-label="MangaShelf: A manga shelf you can rearrange by hand, synced with AniList. React, TypeScript, Tailwind CSS, AniList API. Front-end web project."><title>MangaShelf</title>
+<style>@keyframes v{0%{transform:translateY(-60px)}70%,100%{transform:translateY(140px)}}@keyframes k{0%,100%{opacity:.2}50%{opacity:1}}.v{animation:v 4.5s ease-in-out 1.2s infinite backwards}.k{animation:k 5s ease-in-out -2.6s infinite}@media(prefers-reduced-motion:reduce){.v{display:none}.k{animation:none}}</style>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0d2c"/><stop offset="1" stop-color="#161c58"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfdaff" stop-opacity="0"/><stop offset=".6" stop-color="#dfdaff"/><stop offset="1" stop-color="#dfdaff" stop-opacity="0"/></linearGradient><clipPath id="c"><rect x="5" y="18" width="3" height="132" rx="1.500"/></clipPath></defs>
+<rect x="5" y="5" width="390" height="158" rx="5" fill="url(#b)"/>
+<rect x="5" y="18" width="3" height="132" rx="1.500" fill="#5b78ff"/>
+<g clip-path="url(#c)"><rect class="v" x="5" y="18" width="3" height="56" fill="url(#g)"/></g>
+<path class="k" fill="#fff" d="M368 20Q369.500 30.500 379 32 369.500 33.500 368 44 366.500 33.500 357 32 366.500 30.500 368 20z"/>
+<g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><text x="28" y="40" font-size="18" font-weight="600" fill="#f2f4ff">MangaShelf</text>
+<g font-size="13.500" fill="#c6ccec"><text x="28" y="66">A manga shelf you can rearrange by hand,</text><text x="28" y="85">synced with AniList.</text></g>
+<text x="28" y="119" font-size="13" font-weight="600" fill="#85a2f0">React, TypeScript, Tailwind CSS, AniList API</text>
+<text x="28" y="139" font-size="12" fill="#8089bd">Front-end web project</text></g>
+</svg>
