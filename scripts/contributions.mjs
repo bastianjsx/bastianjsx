@@ -59,7 +59,7 @@ const legendText = [
 ];
 
 writeFileSync("assets/contributions.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="880" height="156" role="img" aria-label="GitHub contributions in ${year}">
-<g fill="#6c80b8" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">
+<g fill="#5273e0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">
 ${[...months, ...weekdays, ...legendText].join("\n")}
 </g>
 <g fill="${blue}">

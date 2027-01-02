@@ -2,13 +2,13 @@
 <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">
 <text x="110" y="72" font-size="30" font-weight="700" fill="#b8cbfa">194</text>
 <text x="110" y="104" font-size="15" fill="#b8cbfa">Total Contributions</text>
-<text x="110" y="130" font-size="12" fill="#6c80b8">Apr 28, 2026 - Present</text>
+<text x="110" y="130" font-size="12" fill="#5273e0">Apr 28, 2026 - Present</text>
 <text x="330" y="82" font-size="28" font-weight="700" fill="#b8cbfa">6</text>
 <text x="330" y="138" font-size="15" font-weight="600" fill="#b8cbfa">Current Streak</text>
-<text x="330" y="160" font-size="12" fill="#6c80b8">Dec 28, 2026 - Jan 2, 2027</text>
+<text x="330" y="160" font-size="12" fill="#5273e0">Dec 28, 2026 - Jan 2, 2027</text>
 <text x="550" y="72" font-size="30" font-weight="700" fill="#b8cbfa">6</text>
 <text x="550" y="104" font-size="15" fill="#b8cbfa">Longest Streak</text>
-<text x="550" y="130" font-size="12" fill="#6c80b8">Nov 20, 2026 - Nov 25, 2026</text>
+<text x="550" y="130" font-size="12" fill="#5273e0">Nov 20, 2026 - Nov 25, 2026</text>
 </g>
 <path d="M220 20v130M440 20v130" stroke="#4f74e8" stroke-opacity=".35"/>
 <path d="M347 34.600A42 42 0 1 1 313 34.600" fill="none" stroke="#b8cbfa" stroke-width="5" stroke-linecap="round"/>

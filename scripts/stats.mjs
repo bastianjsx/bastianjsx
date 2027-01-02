@@ -57,14 +57,14 @@ const range = (dates) => {
 const blue = "#b8cbfa";
 const side = (x, value, label, note) => `<text x="${x}" y="72" font-size="30" font-weight="700" fill="${blue}">${value}</text>
 <text x="${x}" y="104" font-size="15" fill="${blue}">${label}</text>
-<text x="${x}" y="130" font-size="12" fill="#6c80b8">${note}</text>`;
+<text x="${x}" y="130" font-size="12" fill="#5273e0">${note}</text>`;
 
 writeFileSync("assets/stats.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 170" width="660" height="170" role="img" aria-label="${total} total contributions, current streak ${current.length}, longest streak ${longest.length}">
 <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">
 ${side(110, total.toLocaleString("en-US"), "Total Contributions", first ? `${format(first)} - Present` : "")}
 <text x="330" y="82" font-size="28" font-weight="700" fill="${blue}">${current.length}</text>
 <text x="330" y="138" font-size="15" font-weight="600" fill="${blue}">Current Streak</text>
-<text x="330" y="160" font-size="12" fill="#6c80b8">${range(current)}</text>
+<text x="330" y="160" font-size="12" fill="#5273e0">${range(current)}</text>
 ${side(550, longest.length, "Longest Streak", range(longest))}
 </g>
 <path d="M220 20v130M440 20v130" stroke="#4f74e8" stroke-opacity=".35"/>

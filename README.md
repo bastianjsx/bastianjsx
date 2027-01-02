@@ -20,10 +20,18 @@ I develop <b>full-stack web applications</b>, from building the backend and data
 
 I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <b>Node.js, Spring Boot, and PostgreSQL</b> on the back end.
 
+<img src="assets/divider.svg" width="520" alt="">
+
+<b>Live projects:</b> four web apps you can try, with demos linked below
+
+<b>Side project:</b> an interactive <a href="https://juans-portofolio.vercel.app/">3D portfolio</a> designed as a scrapbook journal
+
+<b>Languages:</b> Indonesian (native), English (professional)
+
 <p align="left">
-  <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="assets/connect-linkedin.svg" height="54" alt="LinkedIn"></a>
-  <a href="https://juans-portofolio.vercel.app/"><img src="assets/connect-portfolio.svg" height="54" alt="Portfolio"></a>
-  <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="54" alt="Gmail"></a>
+  <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="assets/connect-linkedin.svg" height="42" alt="LinkedIn"></a>
+  <a href="https://juans-portofolio.vercel.app/"><img src="assets/connect-portfolio.svg" height="42" alt="Portfolio"></a>
+  <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="42" alt="Gmail"></a>
 </p>
 
 <br clear="both">
