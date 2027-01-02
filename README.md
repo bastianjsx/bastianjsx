@@ -20,6 +20,12 @@ I develop <b>full-stack web applications</b>, from building the backend and data
 
 I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <b>Node.js, Spring Boot, and PostgreSQL</b> on the back end.
 
+<p align="left">
+  <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="assets/connect-linkedin.svg" height="54" alt="LinkedIn"></a>
+  <a href="https://juans-portofolio.vercel.app/"><img src="assets/connect-portfolio.svg" height="54" alt="Portfolio"></a>
+  <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="54" alt="Gmail"></a>
+</p>
+
 <br clear="both">
 
 <img src="assets/spacer.svg" width="880" alt="">
@@ -34,22 +40,27 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 <tr>
 <td>
 
-<img src="assets/spacer.svg" width="880" alt="">
+<h3>Languages & Markup</h3>
 
 <p align="left">
-  <b>Languages & Markup</b><br><br>
   <img src="https://skillicons.dev/icons?i=ts,js,java,py,html,css" height="44" alt="Languages & Markup"><br>
   <code>TypeScript</code> · <code>JavaScript</code> · <code>Java</code> · <code>Python</code> · <code>HTML</code> · <code>CSS</code>
 </p>
 
+<img src="assets/divider.svg" width="880" alt="">
+
+<h3>Frameworks & Libraries</h3>
+
 <p align="left">
-  <b>Frameworks & Libraries</b><br><br>
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,spring" height="44" alt="Frameworks & Libraries"><br>
   <code>React</code> · <code>Next.js</code> · <code>Node.js</code> · <code>Spring Boot</code>
 </p>
 
+<img src="assets/divider.svg" width="880" alt="">
+
+<h3>Databases & Developer Tools</h3>
+
 <p align="left">
-  <b>Databases & Developer Tools</b><br><br>
   <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,git,github,vscode,figma" height="44" alt="Databases & Developer Tools"><br>
   <code>PostgreSQL</code> · <code>Prisma</code> · <code>Supabase</code> · <code>Git</code> · <code>GitHub</code> · <code>Visual Studio Code</code> · <code>Figma</code>
 </p>
@@ -113,27 +124,6 @@ I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <
 
 <p align="center">
   <img src="assets/contributions.svg" width="880" alt="GitHub contributions this year">
-</p>
-
-<img src="assets/spacer.svg" width="880" alt="">
-
-</td>
-</tr>
-</table>
-
-<h3><img src="assets/title-connect.svg" width="880" alt="06 / Connect"></h3>
-
-<table>
-<tr>
-<td>
-
-<img src="assets/spacer.svg" width="880" alt="">
-
-<p align="center">
-  <a href="https://github.com/bastianjsx"><img src="assets/connect-github.svg" height="54" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="assets/connect-linkedin.svg" height="54" alt="LinkedIn"></a>
-  <a href="https://juans-portofolio.vercel.app/"><img src="assets/connect-portfolio.svg" height="54" alt="Portfolio"></a>
-  <a href="mailto:juan.sebastian1.id@gmail.com"><img src="assets/connect-gmail.svg" height="54" alt="Gmail"></a>
 </p>
 
 <img src="assets/spacer.svg" width="880" alt="">
