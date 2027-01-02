@@ -1,4 +1,4 @@
-name: Update contribution graph
+name: Update contribution graph and stats
 
 on:
   schedule:
@@ -14,11 +14,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node scripts/contributions.mjs
+      - run: node scripts/stats.mjs
       - name: Commit if changed
         run: |
-          git add assets/contributions.svg
+          git add assets/contributions.svg assets/stats.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update contribution graph"
+          git commit -m "Update contribution graph and stats"
           git push

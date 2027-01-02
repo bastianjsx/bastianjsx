@@ -4,9 +4,23 @@
 
 <h1 align="center">Juan Sebastian</h1>
 
-<p align="center">
-  I develop full-stack web applications, from building the backend and database to integrating APIs and designing a clear, easy-to-use interface.
-</p>
+<br>
+
+<h3 align="center">About Me</h3>
+
+<img src="assets/about.jpg" align="right" width="240" alt="Illustration of a blue-haired girl kneeling on a beach at night">
+
+<br>
+
+Hi there! I'm <b>Juan Sebastian</b>, a Computer Science student at <b>BINUS University</b>.
+
+I develop <b>full-stack web applications</b>, from building the backend and database to integrating APIs and designing a clear, easy-to-use interface.
+
+I mostly work with <b>TypeScript, React, and Next.js</b> on the front end, and <b>Node.js, Spring Boot, and PostgreSQL</b> on the back end.
+
+I like making things that solve small everyday problems, like tracking expenses from Gmail receipts or knowing when the shampoo is about to run out.
+
+<br clear="both">
 
 <br>
 
@@ -65,6 +79,15 @@
   <a href="https://github.com/bastianjsx"><img src="https://img.shields.io/badge/GitHub-0f1444?style=for-the-badge&logo=github&logoColor=cfd8ff" height="30" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/juan-sebastian-a26248326/"><img src="https://img.shields.io/badge/LinkedIn-0f1444?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2NmZDhmZiI%2BPHBhdGggZD0iTTIgOGg0LjUwMHYxNEgyek00LjI1MCAxLjUwMGEyLjYwMCAyLjYwMCAwIDEgMSAwIDUuMjAwIDIuNjAwIDIuNjAwIDAgMCAxIDAtNS4yMDB6TTkgOGg0LjMwMHYyYy43LTEuMjAwIDIuMjAwLTIuMzAwIDQuMzAwLTIuMzAwIDQuNDAwIDAgNS40MDAgMi44MDAgNS40MDAgNi42MDBWMjJoLTQuNTAwdi02LjkwMGMwLTEuNzAwIDAtMy42MDAtMi4zMDAtMy42MDBzLTIuNzAwIDEuNzAwLTIuNzAwIDMuNTAwdjdIOXoiLz48L3N2Zz4%3D&logoColor=cfd8ff" height="30" alt="LinkedIn"></a>
   <a href="https://juans-portofolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f1444?style=for-the-badge&logo=vercel&logoColor=cfd8ff" height="30" alt="Portfolio"></a>
+  <a href="mailto:juan.sebastian1.id@gmail.com"><img src="https://img.shields.io/badge/Gmail-0f1444?style=for-the-badge&logo=gmail&logoColor=cfd8ff" height="30" alt="Gmail"></a>
+</p>
+
+<br>
+
+<h3 align="center">GitHub Stats</h3>
+
+<p align="center">
+  <img src="assets/stats.svg" width="660" alt="Total contributions, current streak and longest streak">
 </p>
 
 <br>
